@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Kohalikud andmed ja genereeritud aruanded
+data/inbox/*.csv
+data/archive/*.csv
+reports/*.md
